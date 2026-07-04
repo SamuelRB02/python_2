@@ -1,0 +1,25 @@
+﻿column,missing_values,missing_pct
+euribor3m,9256,21.525581395348837
+default,8981,20.886046511627907
+age,5120,11.906976744186046
+education,1807,4.202325581395349
+loan,1026,2.386046511627907
+housing,1026,2.386046511627907
+cons.price.idx,471,1.0953488372093023
+job,345,0.8023255813953488
+date,248,0.5767441860465117
+marital,85,0.19767441860465115
+Unnamed: 0,0,0.0
+contact,0,0.0
+pdays,0,0.0
+previous,0,0.0
+campaign,0,0.0
+duration,0,0.0
+emp.var.rate,0,0.0
+poutcome,0,0.0
+nr.employed,0,0.0
+cons.conf.idx,0,0.0
+y,0,0.0
+latitude,0,0.0
+longitude,0,0.0
+id_,0,0.0

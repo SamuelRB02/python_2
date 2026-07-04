@@ -1,0 +1,8 @@
+﻿metric,value
+bank_rows_raw,43000.0
+customer_rows_raw,43170.0
+merged_rows,43000.0
+bank_unique_ids,43000.0
+customer_unique_ids,43170.0
+matched_customers,43000.0
+subscription_rate,0.11265116279069767
